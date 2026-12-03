@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plataformas do Nino | Grupo de promoções</title>
+<meta name="description" content="Grupo no WhatsApp com as promoções do dia das casas de apostas licenciadas. Proibido para menores de 18 anos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07090c;--card:#10151c;--line:#1f2a35;--neon:#21ff7a;--gold:#ffc83d;--red:#ff3b4e;--txt:#f4f7fa;--mut:#9aa7b4}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif}
+body{min-height:100vh;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 400px at 15% 10%,rgba(33,255,122,.18),transparent 60%),radial-gradient(500px 400px at 90% 30%,rgba(255,200,61,.14),transparent 60%),radial-gradient(500px 500px at 50% 110%,rgba(255,59,78,.14),transparent 60%),var(--bg)}
+.grid{position:fixed;inset:0;z-index:-1;opacity:.12;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(circle at 50% 30%,#000 30%,transparent 75%);mask-image:radial-gradient(circle at 50% 30%,#000 30%,transparent 75%)}
+.wrap{max-width:560px;margin:0 auto;padding:28px 16px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mut)}
+.tag{border:1px solid var(--red);color:var(--red);padding:3px 8px;border-radius:99px;font-weight:800}
+.live{display:flex;align-items:center;gap:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--neon);box-shadow:0 0 10px var(--neon);animation:blink 1.2s infinite}
+.hero{text-align:center;margin-top:34px}
+.chips{font-size:40px;letter-spacing:6px;animation:float 3s ease-in-out infinite}
+h1{font-family:'Bebas Neue',sans-serif;font-size:64px;line-height:.95;margin-top:10px;letter-spacing:1px;background:linear-gradient(90deg,var(--neon),var(--gold),var(--neon));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite;filter:drop-shadow(0 0 18px rgba(33,255,122,.35))}
+.sub{margin-top:14px;font-size:17px;color:var(--mut);line-height:1.5}
+.sub b{color:var(--txt)}
+.cta{display:block;margin:28px auto 0;max-width:420px;text-align:center;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:.5px;color:#04130a;background:linear-gradient(180deg,#4dff95,var(--neon));padding:20px 24px;border-radius:16px;animation:pulse 1.8s infinite;transition:transform .15s}
+.cta:hover{transform:scale(1.03)}
+.cta:active{transform:scale(.98)}
+.note{text-align:center;margin-top:10px;font-size:13px;color:var(--mut)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}
+.card{background:linear-gradient(180deg,var(--card),#0b1016);border:1px solid var(--line);border-radius:16px;padding:16px;opacity:0;transform:translateY(16px);animation:up .6s forwards;box-shadow:inset 0 1px 0 rgba(33,255,122,.25)}
+.card:nth-child(2){animation-delay:.1s}
+.card:nth-child(3){animation-delay:.2s}
+.card:nth-child(4){animation-delay:.3s}
+.ico{font-size:26px}
+.card h3{margin-top:8px;font-size:15px}
+.card p{margin-top:4px;font-size:13px;color:var(--mut);line-height:1.4}
+.how{margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.how h2{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--gold);letter-spacing:1px}
+.step{display:flex;gap:12px;align-items:center;margin-top:12px;font-size:15px}
+.n{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#07090c;background:var(--gold)}
+.cta2{margin-top:30px}
+footer{margin-top:36px;text-align:center;font-size:12px;color:var(--mut);line-height:1.6;border-top:1px solid var(--line);padding-top:18px}
+footer p+p{margin-top:6px}
+.b18{display:inline-block;font-weight:800;color:var(--txt);border:2px solid var(--red);border-radius:50%;width:42px;height:42px;line-height:38px;margin-bottom:8px}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(33,255,122,.65),0 10px 30px rgba(33,255,122,.35)}70%{box-shadow:0 0 0 18px rgba(33,255,122,0),0 10px 30px rgba(33,255,122,.35)}100%{box-shadow:0 0 0 0 rgba(33,255,122,0),0 10px 30px rgba(33,255,122,.35)}}
+@keyframes shine{to{background-position:200% center}}
+@keyframes float{50%{transform:translateY(-6px)}}
+@keyframes blink{50%{opacity:.3}}
+@keyframes up{to{opacity:1;transform:none}}
+@media (max-width:380px){h1{font-size:52px}.cards{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="grid"></div>
+<main class="wrap">
+<div class="top"><span class="tag">+18</span><span class="live"><span class="dot"></span>Promoções saindo todo dia</span></div>
+<section class="hero">
+<div class="chips">🎰 ⚽ 🎲</div>
+<h1>PLATAFORMAS<br>DO NINO</h1>
+<p class="sub">O grupo no WhatsApp onde eu solto <b>as melhores promoções das casas</b> todo dia, em primeira mão.</p>
+<a class="cta" href="https://chat.whatsapp.com/KYrnBY0i4uD1qbSmn52IZ3" rel="noopener">ENTRAR NO GRUPO 👉</a>
+<p class="note">É de graça · Você sai quando quiser</p>
+</section>
+<section class="cards">
+<div class="card"><div class="ico">🚀</div><h3>Odds turbinadas</h3><p>As cotações aumentadas dos jogos do dia, assim que saem.</p></div>
+<div class="card"><div class="ico">⚡</div><h3>Pagamento antecipado</h3><p>Os jogos com essa promoção ativa, separados pra você.</p></div>
+<div class="card"><div class="ico">🔁</div><h3>Cashback</h3><p>Quais casas estão com cashback e como funciona cada um.</p></div>
+<div class="card"><div class="ico">🎯</div><h3>Múltiplas turbinadas</h3><p>As múltiplas com aumento da casa, sem você precisar caçar.</p></div>
+</section>
+<section class="how">
+<h2>Como funciona</h2>
+<div class="step"><span class="n">1</span>Toca no botão e entra no grupo</div>
+<div class="step"><span class="n">2</span>Ativa as notificações</div>
+<div class="step"><span class="n">3</span>Recebe as promoções do dia no celular</div>
+</section>
+<a class="cta cta2" href="https://chat.whatsapp.com/KYrnBY0i4uD1qbSmn52IZ3" rel="noopener">QUERO ENTRAR 🎰</a>
+<footer>
+<div class="b18">18+</div>
+<p><b>Proibido para menores de 18 anos.</b> Apostas envolvem risco de perda financeira e não são forma de renda. Jogue com responsabilidade e só com o que pode perder.</p>
+<p>Promoções sujeitas aos termos de cada casa licenciada (.bet.br). Conteúdo de afiliado.</p>
+</footer>
+</main>
+</body>
+</html>
